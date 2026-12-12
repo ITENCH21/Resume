@@ -369,6 +369,27 @@ body[data-theme="light"] .hero-title {
   font-size: 0.8rem;
 }
 
+.pdf-btn {
+  display: inline-flex;
+  align-items: center;
+  gap: 8px;
+  margin-top: 16px;
+  padding: 9px 18px;
+  border-radius: 100px;
+  background: linear-gradient(135deg, var(--accent1), var(--accent2));
+  color: #fff;
+  font-size: 0.86rem;
+  font-weight: 600;
+  text-decoration: none;
+  box-shadow: 0 6px 18px rgba(0, 150, 220, 0.25);
+  transition: transform 0.2s ease, box-shadow 0.2s ease;
+}
+
+.pdf-btn:hover {
+  transform: translateY(-1px);
+  box-shadow: 0 8px 22px rgba(0, 150, 220, 0.35);
+}
+
 .experience-chip {
   padding: 5px 14px;
   border: 1px solid rgba(0, 200, 255, 0.3);
@@ -1352,6 +1373,7 @@ a[href^="mailto"] {
   body::before,
   body::after,
   .theme-toggle,
+  .pdf-btn,
   .avatar-upload-hint {
     display: none;
   }
